@@ -61,36 +61,68 @@
  ],
  "log": {
   "JEPQ": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 1151,
+   "dividends": 55,
+   "asOf": "2026-12-03",
+   "notes": []
   },
   "JEPI": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 1643,
+   "dividends": 77,
+   "asOf": "2026-12-03",
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "SCHD": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 3802,
+   "dividends": 60,
+   "asOf": "2026-12-03",
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "QQQ": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 5263,
+   "dividends": 86,
+   "asOf": "2026-12-03",
+   "notes": []
   },
   "SPY": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 5263,
+   "dividends": 83,
+   "asOf": "2026-12-03",
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "O": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 5263,
+   "dividends": 251,
+   "asOf": "2026-12-03",
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "QQQI": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 715,
+   "dividends": 34,
+   "asOf": "2026-12-03",
+   "notes": []
   },
   "GPIQ": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거"
+   "ok": true,
+   "rows": 778,
+   "dividends": 37,
+   "asOf": "2026-12-03",
+   "notes": []
   }
  }
 }
