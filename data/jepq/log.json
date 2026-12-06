@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-05",
+ "checked": "2026-12-06",
  "parts": {
   "holdings": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "kr_cost": {
    "ok": false,
-   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x754eb183fc20>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
+   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x78803623bc80>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
   }
  }
 }
