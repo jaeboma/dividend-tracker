@@ -3,7 +3,7 @@
  "parts": {
   "holdings": {
    "ok": true,
-   "note": "기준일 2026-12-07 (갱신)"
+   "note": "기준일 2026-12-07"
   },
   "official": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "kr_cost": {
    "ok": false,
-   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x7f72d0146ab0>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
+   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x7ef4ed13f170>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
   }
  }
 }
