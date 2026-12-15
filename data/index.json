@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14",
- "checked": "2026-12-14",
+ "updated": "2026-12-16",
+ "checked": "2026-12-16",
  "since": "2006-01-01",
  "fxSource": "Yahoo Finance KRW=X 종가",
  "tickers": [
@@ -8,49 +8,49 @@
    "symbol": "JEPQ",
    "name": "JPMorgan Nasdaq Equity Premium Income ETF",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "JEPI",
    "name": "JPMorgan Equity Premium Income ETF",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "SCHD",
    "name": "Schwab U.S. Dividend Equity ETF",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "SPY",
    "name": "State Street SPDR S&P 500 ETF Trust",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "O",
    "name": "Realty Income Corporation",
    "type": "EQUITY",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "QQQI",
    "name": "NEOS NASDAQ-100(R) High Income ETF",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   },
   {
    "symbol": "GPIQ",
    "name": "Goldman Sachs Nasdaq-100 Premiu",
    "type": "ETF",
-   "asOf": "2026-12-14"
+   "asOf": "2026-12-15"
   }
  ],
  "extra": [],
@@ -62,66 +62,66 @@
  "log": {
   "JEPQ": {
    "ok": true,
-   "rows": 1158,
+   "rows": 1159,
    "dividends": 55,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": []
   },
   "JEPI": {
    "ok": true,
-   "rows": 1650,
+   "rows": 1651,
    "dividends": 78,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
    ]
   },
   "SCHD": {
    "ok": true,
-   "rows": 3809,
+   "rows": 3810,
    "dividends": 61,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
    ]
   },
   "QQQ": {
    "ok": true,
-   "rows": 5270,
+   "rows": 5271,
    "dividends": 86,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": []
   },
   "SPY": {
    "ok": true,
-   "rows": 5270,
+   "rows": 5271,
    "dividends": 83,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
    ]
   },
   "O": {
    "ok": true,
-   "rows": 5270,
+   "rows": 5271,
    "dividends": 251,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
    ]
   },
   "QQQI": {
    "ok": true,
-   "rows": 722,
+   "rows": 723,
    "dividends": 34,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": []
   },
   "GPIQ": {
    "ok": true,
-   "rows": 785,
+   "rows": 786,
    "dividends": 37,
-   "asOf": "2026-12-14",
+   "asOf": "2026-12-15",
    "notes": []
   }
  }
