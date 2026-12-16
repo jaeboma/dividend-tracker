@@ -12,11 +12,14 @@ tickers.json 에 적힌 종목(과 비교 기준 종목)마다 아래 자료를 
 """
 import datetime as dt
 import json
+import math
 import pathlib
 import sys
 import time
 import traceback
+from zoneinfo import ZoneInfo
 
+import exchange_calendars as xcals
 import requests
 import yfinance as yf
 
@@ -25,6 +28,37 @@ DATA = ROOT / "data"
 TDIR = DATA / "t"
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
 KST = dt.timezone(dt.timedelta(hours=9))
+NEW_YORK = ZoneInfo("America/New_York")
+CLOSE_DELAY = dt.timedelta(minutes=15)
+
+
+def completed_us_equity_sessions(since, observed_at):
+    """Supported watchlist: US-listed stocks/ETFs, using the US equity calendar."""
+    if observed_at.tzinfo is None or observed_at.utcoffset() is None:
+        raise ValueError("관측 시각에 시간대가 필요함")
+    market_day = observed_at.astimezone(NEW_YORK).date()
+    start = dt.date.fromisoformat(since)
+    if start > market_day:
+        return frozenset()
+    cal = xcals.get_calendar("XNYS", start=(start - dt.timedelta(days=7)).isoformat(),
+                            end=(market_day + dt.timedelta(days=7)).isoformat())
+    # A post-close delay reduces snapshot races; Yahoo daily bars have no finality flag.
+    cutoff = observed_at - CLOSE_DELAY
+    return frozenset(iso(session) for session, closes_at in cal.closes.items()
+                     if session.date() >= start and closes_at <= cutoff)
+
+
+def session_date(timestamp):
+    if timestamp.tzinfo is not None:
+        timestamp = timestamp.astimezone(NEW_YORK)
+    return iso(timestamp)
+
+
+def check_price_regression(old, new, completed):
+    # A previously leaked non-session/in-progress row must not block recovery.
+    last_eligible = max((r[0] for r in old if r[0] in completed), default="")
+    if new[-1][0] < last_eligible:
+        raise RuntimeError("마지막 거래일이 기존보다 과거")
 
 
 def iso(d):
@@ -88,26 +122,41 @@ def on_or_before(table, dates, day):
 
 def attach_close_fx(divs, prices, fx, today):
     close = {r[0]: r[1] for r in prices}
-    pdates = [r[0] for r in prices]
     fdates = sorted(fx)
     for r in divs:
-        r["close"] = close.get(r["ex"]) or (on_or_before(close, pdates, r["ex"]) if r["ex"] <= today else None)
+        # Never label an earlier session as the ex-date close.
+        r["close"] = close.get(r["ex"])
         pay = r["pay"] or r["ex"]
         r["fx"] = on_or_before(fx, fdates, pay) if (fx and pay <= today) else None
     return divs
 
 
 # ---------------------------------------------------------------- 수집
-def fetch_history(sym, since):
+def fetch_history(sym, since, completed=None):
+    if completed is None:
+        completed = completed_us_equity_sessions(since, dt.datetime.now(dt.timezone.utc))
     h = yf.Ticker(sym).history(start=since, auto_adjust=False, actions=True)
-    h = h[h["Close"].notna()]
-    if len(h) < 30:
-        raise RuntimeError(f"가격 자료가 너무 적음({len(h)}행)")
+    if "Close" not in h:
+        raise RuntimeError("가격 자료에 Close 열이 없음")
     adj = h["Adj Close"] if "Adj Close" in h else h["Close"]
-    prices = [[iso(d), round(float(c), 4), round(float(a), 4)] for d, c, a in zip(h.index, h["Close"], adj)]
-    divs = [(iso(d), float(v)) for d, v in h["Dividends"].items() if v and v > 0] if "Dividends" in h else []
-    splits = [(iso(d), float(v)) for d, v in h["Stock Splits"].items() if v and v > 0] if "Stock Splits" in h else []
-    return prices, divs, splits
+    accepted, skipped = {}, set()
+    for ts, raw_close, adjusted in zip(h.index, h["Close"], adj):
+        day = session_date(ts)
+        if not math.isfinite(raw_close) or raw_close <= 0:
+            continue
+        if day not in completed:
+            skipped.add(day)
+            continue
+        if not math.isfinite(adjusted) or adjusted <= 0:
+            raise RuntimeError(f"수정주가가 비정상임({day})")
+        accepted[day] = [day, round(float(raw_close), 4), round(float(adjusted), 4)]
+    prices = [accepted[day] for day in sorted(accepted)]
+    if len(prices) < 30:
+        raise RuntimeError(f"마감 확인된 가격 자료가 너무 적음({len(prices)}행)")
+    # Keep dividend and split events independent from price-row finality.
+    divs = [(session_date(d), float(v)) for d, v in h["Dividends"].items() if v and v > 0] if "Dividends" in h else []
+    splits = [(session_date(d), float(v)) for d, v in h["Stock Splits"].items() if v and v > 0] if "Stock Splits" in h else []
+    return prices, sorted(divs), sorted(splits), sorted(skipped)
 
 
 def fetch_nasdaq_dividends(sym, kinds):
@@ -215,9 +264,11 @@ def fetch_fund(sym):
     return dict(top=top, sectors=sectors, assets=assets)
 
 
-def collect(sym, since, fx, today):
+def collect(sym, since, fx, today, completed=None):
     notes = []
-    prices, ydivs, splits = fetch_history(sym, since)
+    prices, ydivs, splits, skipped = fetch_history(sym, since, completed)
+    if skipped:
+        notes.append(f"정규장 마감 미확인 가격 {len(skipped)}일 제외(마지막 {skipped[-1]})")
     try:
         info = fetch_info(sym)
     except Exception as e:  # noqa: BLE001
@@ -248,7 +299,10 @@ def main():
     tickers = [str(t).strip().upper() for t in cfg.get("tickers", []) if str(t).strip()]
     bench = [str(t).strip().upper() for t in cfg.get("benchmarks", []) if str(t).strip()]
     every = list(dict.fromkeys(tickers + bench))
-    today = dt.datetime.now(KST).date().isoformat()
+    # Freeze eligibility before fetching any prices, even if the job crosses the close.
+    observed_at = dt.datetime.now(dt.timezone.utc)
+    today = observed_at.astimezone(KST).date().isoformat()
+    completed = completed_us_equity_sessions(since, observed_at)
     TDIR.mkdir(parents=True, exist_ok=True)
 
     fx = {}
@@ -263,10 +317,9 @@ def main():
         dst = TDIR / f"{sym}.json"
         old = json.loads(dst.read_text(encoding="utf-8")) if dst.exists() else None
         try:
-            new, notes = collect(sym, since, fx, today)
+            new, notes = collect(sym, since, fx, today, completed)
             if old:
-                if new["prices"][-1][0] < old["prices"][-1][0]:
-                    raise RuntimeError("마지막 거래일이 기존보다 과거")
+                check_price_regression(old["prices"], new["prices"], completed)
                 if len(new["dividends"]) < len(old["dividends"]) - 1:
                     raise RuntimeError(f"배당 이력이 줄어듦({len(old['dividends'])}→{len(new['dividends'])})")
                 if new["holdings"] is None and old.get("holdings"):

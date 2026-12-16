@@ -37,6 +37,9 @@ jobs:
 
       - run: pip install -r requirements.txt
 
+      - name: 수집기 회귀 테스트
+        run: python -m unittest discover -s tests -p 'test_collect_sessions.py'
+
       - name: 종목별 자료 수집
         run: python scripts/collect.py
 
