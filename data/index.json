@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17",
- "checked": "2026-12-17",
+ "updated": "2026-12-18",
+ "checked": "2026-12-18",
  "since": "2006-01-01",
  "fxSource": "Yahoo Finance KRW=X 종가",
  "tickers": [
@@ -65,7 +65,9 @@
    "rows": 1160,
    "dividends": 55,
    "asOf": "2026-12-16",
-   "notes": []
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "JEPI": {
    "ok": true,
@@ -90,7 +92,9 @@
    "rows": 5272,
    "dividends": 86,
    "asOf": "2026-12-16",
-   "notes": []
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "SPY": {
    "ok": true,
@@ -113,16 +117,20 @@
   "QQQI": {
    "ok": true,
    "rows": 724,
-   "dividends": 35,
+   "dividends": 34,
    "asOf": "2026-12-16",
-   "notes": []
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   },
   "GPIQ": {
    "ok": true,
    "rows": 787,
    "dividends": 37,
    "asOf": "2026-12-16",
-   "notes": []
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ]
   }
  }
 }
