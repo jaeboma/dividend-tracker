@@ -1,15 +1,15 @@
 {
- "asOf": "2026-12-17",
+ "asOf": "2026-12-18",
  "basis": "official",
  "source": "J.P. Morgan Asset Management JEPQ Daily Holdings (엑셀)",
  "summary": {
-  "stock": 82.6093,
-  "eln": 16.3492,
-  "cash": 1.0415,
+  "stock": 82.8465,
+  "eln": 16.0644,
+  "cash": 1.0891,
   "other": 0,
-  "stockCount": 95,
+  "stockCount": 93,
   "elnCount": 15,
-  "totalMV": 40894286120.7
+  "totalMV": 41359303185.9
  },
  "items": [
   {
@@ -17,162 +17,171 @@
    "name": "APPLE INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 8697623.0,
-   "mv": 2859169608.79,
-   "weight": 6.991611
+   "shares": 7934362.0,
+   "mv": 2679910109.12,
+   "weight": 6.479582
   },
   {
    "symbol": "MSFT",
    "name": "MICROSOFT CORP COMMON",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 4602095.0,
-   "mv": 2021240124.0,
-   "weight": 4.942598
+   "shares": 4230618.0,
+   "mv": 1912873928.7,
+   "weight": 4.625015
   },
   {
    "symbol": "NVDA",
    "name": "NVIDIA CORP COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 14649830.0,
-   "mv": 2018307079.1,
-   "weight": 4.935426
-  },
-  {
-   "symbol": "MU",
-   "name": "MICRON TECHNOLOGY INC",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 2094657.0,
-   "mv": 1801007035.17,
-   "weight": 4.404055
+   "shares": 13443079.0,
+   "mv": 1898431616.38,
+   "weight": 4.590096
   },
   {
    "symbol": "AMZN",
    "name": "AMAZON.COM INC COMMON",
    "type": "stock",
    "sector": "Consumer Discretionary",
-   "shares": 6787969.0,
-   "mv": 1761002797.67,
-   "weight": 4.306232
+   "shares": 6261928.0,
+   "mv": 1655528524.64,
+   "weight": 4.002796
   },
   {
    "symbol": "GOOG",
    "name": "ALPHABET INC-CL C -",
    "type": "stock",
    "sector": "Communication Services",
-   "shares": 6292889.0,
-   "mv": 1732369412.81,
-   "weight": 4.236214
+   "shares": 5757514.0,
+   "mv": 1604100975.54,
+   "weight": 3.878453
+  },
+  {
+   "symbol": "MU",
+   "name": "MICRON TECHNOLOGY INC",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 1887195.0,
+   "mv": 1521777432.15,
+   "weight": 3.679408
   },
   {
    "symbol": "AMD",
    "name": "ADVANCED MICRO DEVICES",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 2927019.0,
-   "mv": 1484525496.42,
-   "weight": 3.630154
-  },
-  {
-   "symbol": "META",
-   "name": "META PLATFORMS INC COMMON",
-   "type": "stock",
-   "sector": "Communication Services",
-   "shares": 1859361.0,
-   "mv": 1308618271.8,
-   "weight": 3.200003
+   "shares": 2846547.0,
+   "mv": 1459823163.48,
+   "weight": 3.529613
   },
   {
    "symbol": "AVGO",
    "name": "BROADCOM INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 2512537.0,
-   "mv": 977502519.85,
-   "weight": 2.390316
+   "shares": 3519442.0,
+   "mv": 1373743795.86,
+   "weight": 3.321487
+  },
+  {
+   "symbol": "META",
+   "name": "META PLATFORMS INC COMMON",
+   "type": "stock",
+   "sector": "Communication Services",
+   "shares": 1886376.0,
+   "mv": 1343967444.96,
+   "weight": 3.249492
+  },
+  {
+   "symbol": "ANT",
+   "name": "ANTHROPIC PBC COMMON",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 7145543.0,
+   "mv": 1108059353.01,
+   "weight": 2.679105
   },
   {
    "symbol": "TSLA",
    "name": "TESLA INC COMMON STOCK",
    "type": "stock",
    "sector": "Consumer Discretionary",
-   "shares": 2569483.0,
-   "mv": 966202692.49,
-   "weight": 2.362684
-  },
-  {
-   "symbol": "WMT",
-   "name": "WALMART INC COMMON STOCK",
-   "type": "stock",
-   "sector": "Consumer Staples",
-   "shares": 6932880.0,
-   "mv": 832777545.6,
-   "weight": 2.036415
+   "shares": 2648957.0,
+   "mv": 1041914256.81,
+   "weight": 2.519177
   },
   {
    "symbol": "SPCX",
    "name": "SPACE EXPLORATION",
    "type": "stock",
    "sector": "Communication Services",
-   "shares": 4859760.0,
-   "mv": 740676021.6,
-   "weight": 1.811197
+   "shares": 6211367.0,
+   "mv": 956550518.0,
+   "weight": 2.312782
+  },
+  {
+   "symbol": "WMT",
+   "name": "WALMART INC COMMON STOCK",
+   "type": "stock",
+   "sector": "Consumer Staples",
+   "shares": 7673297.0,
+   "mv": 934454108.66,
+   "weight": 2.259357
   },
   {
    "symbol": "PANW",
    "name": "PALO ALTO NETWORKS INC",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 1557636.0,
-   "mv": 725842799.64,
-   "weight": 1.774925
-  },
-  {
-   "symbol": "CSCO",
-   "name": "CISCO SYSTEMS INC COMMON",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 4848009.0,
-   "mv": 607067686.98,
-   "weight": 1.48448
+   "shares": 1478836.0,
+   "mv": 720858608.2,
+   "weight": 1.742918
   },
   {
    "symbol": "PLTR",
    "name": "PALANTIR TECHNOLOGIES INC",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 3041474.0,
-   "mv": 592479135.2,
-   "weight": 1.448807
+   "shares": 2952351.0,
+   "mv": 603047215.26,
+   "weight": 1.458069
+  },
+  {
+   "symbol": "CSCO",
+   "name": "CISCO SYSTEMS INC COMMON",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 4572625.0,
+   "mv": 598876696.25,
+   "weight": 1.447985
   },
   {
    "symbol": "LRCX",
    "name": "LAM RESEARCH CORP COMMON",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 2919651.0,
-   "mv": 582908322.15,
-   "weight": 1.425403
+   "shares": 2828486.0,
+   "mv": 557720869.48,
+   "weight": 1.348477
   },
   {
    "symbol": "COST",
    "name": "COSTCO WHOLESALE CORP",
    "type": "stock",
    "sector": "Consumer Staples",
-   "shares": 541405.0,
-   "mv": 552070678.5,
-   "weight": 1.349995
+   "shares": 509717.0,
+   "mv": 530625591.34,
+   "weight": 1.282966
   },
   {
    "symbol": "STX",
    "name": "SEAGATE TECHNOLOGY",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 845964.0,
-   "mv": 533617171.92,
-   "weight": 1.30487
+   "shares": 834461.0,
+   "mv": 512000235.77,
+   "weight": 1.237932
   },
   {
    "symbol": "NDX_4",
@@ -180,26 +189,8 @@
    "type": "eln",
    "sector": "",
    "shares": 17572.0,
-   "mv": 479421266.54,
-   "weight": 1.172343
-  },
-  {
-   "symbol": "NDX_5",
-   "name": "NDX_5",
-   "type": "eln",
-   "sector": "",
-   "shares": 17929.0,
-   "mv": 466270844.73,
-   "weight": 1.140186
-  },
-  {
-   "symbol": "NDX_6",
-   "name": "NDX_6",
-   "type": "eln",
-   "sector": "",
-   "shares": 18044.0,
-   "mv": 465426307.89,
-   "weight": 1.138121
+   "mv": 479269466.95,
+   "weight": 1.158795
   },
   {
    "symbol": "NDX_2",
@@ -207,8 +198,8 @@
    "type": "eln",
    "sector": "",
    "shares": 16665.0,
-   "mv": 465003708.98,
-   "weight": 1.137087
+   "mv": 470584975.63,
+   "weight": 1.137797
   },
   {
    "symbol": "NDX_3",
@@ -216,8 +207,8 @@
    "type": "eln",
    "sector": "",
    "shares": 16595.0,
-   "mv": 463422252.8,
-   "weight": 1.13322
+   "mv": 469109841.88,
+   "weight": 1.134231
   },
   {
    "symbol": "NDX_1",
@@ -225,80 +216,8 @@
    "type": "eln",
    "sector": "",
    "shares": 16545.0,
-   "mv": 460472563.92,
-   "weight": 1.126007
-  },
-  {
-   "symbol": "NFLX",
-   "name": "NETFLIX INC COMMON STOCK",
-   "type": "stock",
-   "sector": "Communication Services",
-   "shares": 7601210.0,
-   "mv": 459721180.8,
-   "weight": 1.12417
-  },
-  {
-   "symbol": "NDX_7",
-   "name": "NDX_7",
-   "type": "eln",
-   "sector": "",
-   "shares": 16626.0,
-   "mv": 454921441.64,
-   "weight": 1.112433
-  },
-  {
-   "symbol": "NDX_8",
-   "name": "NDX_8",
-   "type": "eln",
-   "sector": "",
-   "shares": 16349.0,
-   "mv": 454514603.5,
-   "weight": 1.111438
-  },
-  {
-   "symbol": "NDX_9",
-   "name": "NDX_9",
-   "type": "eln",
-   "sector": "",
-   "shares": 16442.0,
-   "mv": 452973733.5,
-   "weight": 1.10767
-  },
-  {
-   "symbol": "NDX_12",
-   "name": "NDX_12",
-   "type": "eln",
-   "sector": "",
-   "shares": 16758.0,
-   "mv": 448847175.76,
-   "weight": 1.097579
-  },
-  {
-   "symbol": "ADI",
-   "name": "ANALOG DEVICES INC COMMON",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 1222205.0,
-   "mv": 443489306.3,
-   "weight": 1.084477
-  },
-  {
-   "symbol": "NDX_11",
-   "name": "NDX_11",
-   "type": "eln",
-   "sector": "",
-   "shares": 16859.0,
-   "mv": 441434042.36,
-   "weight": 1.079452
-  },
-  {
-   "symbol": "NDX_10",
-   "name": "NDX_10",
-   "type": "eln",
-   "sector": "",
-   "shares": 17010.0,
-   "mv": 439669046.5,
-   "weight": 1.075136
+   "mv": 466983433.22,
+   "weight": 1.129089
   },
   {
    "symbol": "CRWD",
@@ -306,17 +225,107 @@
    "type": "stock",
    "sector": "Information Technology",
    "shares": 1809219.0,
-   "mv": 436202700.9,
-   "weight": 1.066659
+   "mv": 461604135.66,
+   "weight": 1.116083
   },
   {
-   "symbol": "CASH",
-   "name": "CASH",
+   "symbol": "NDX_8",
+   "name": "NDX_8",
+   "type": "eln",
+   "sector": "",
+   "shares": 16349.0,
+   "mv": 458430933.86,
+   "weight": 1.108411
+  },
+  {
+   "symbol": "NDX_7",
+   "name": "NDX_7",
+   "type": "eln",
+   "sector": "",
+   "shares": 16626.0,
+   "mv": 456674573.2,
+   "weight": 1.104164
+  },
+  {
+   "symbol": "NDX_5",
+   "name": "NDX_5",
+   "type": "eln",
+   "sector": "",
+   "shares": 17929.0,
+   "mv": 456662472.38,
+   "weight": 1.104135
+  },
+  {
+   "symbol": "NDX_9",
+   "name": "NDX_9",
+   "type": "eln",
+   "sector": "",
+   "shares": 16442.0,
+   "mv": 455100448.49,
+   "weight": 1.100358
+  },
+  {
+   "symbol": "NDX_6",
+   "name": "NDX_6",
+   "type": "eln",
+   "sector": "",
+   "shares": 18044.0,
+   "mv": 454637948.43,
+   "weight": 1.09924
+  },
+  {
+   "symbol": "NDX_12",
+   "name": "NDX_12",
+   "type": "eln",
+   "sector": "",
+   "shares": 16758.0,
+   "mv": 446479095.24,
+   "weight": 1.079513
+  },
+  {
+   "symbol": "NFLX",
+   "name": "NETFLIX INC COMMON STOCK",
+   "type": "stock",
+   "sector": "Communication Services",
+   "shares": 7221403.0,
+   "mv": 444332926.59,
+   "weight": 1.074324
+  },
+  {
+   "symbol": "NDX_11",
+   "name": "NDX_11",
+   "type": "eln",
+   "sector": "",
+   "shares": 16859.0,
+   "mv": 437033948.73,
+   "weight": 1.056676
+  },
+  {
+   "symbol": "NDX_10",
+   "name": "NDX_10",
+   "type": "eln",
+   "sector": "",
+   "shares": 17010.0,
+   "mv": 434133425.04,
+   "weight": 1.049663
+  },
+  {
+   "symbol": "JIMXX",
+   "name": "JPMORGAN PRIME MONEY",
    "type": "cash",
    "sector": "",
-   "shares": 425926294.0,
-   "mv": 425926294.89,
-   "weight": 1.04153
+   "shares": 425959699.0,
+   "mv": 425959699.61,
+   "weight": 1.029901
+  },
+  {
+   "symbol": "ADI",
+   "name": "ANALOG DEVICES INC COMMON",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 1116447.0,
+   "mv": 409903516.05,
+   "weight": 0.991079
   },
   {
    "symbol": "NDX_15",
@@ -324,8 +333,8 @@
    "type": "eln",
    "sector": "",
    "shares": 16760.0,
-   "mv": 411289349.99,
-   "weight": 1.005738
+   "mv": 403450428.65,
+   "weight": 0.975477
   },
   {
    "symbol": "NDX_13",
@@ -333,8 +342,8 @@
    "type": "eln",
    "sector": "",
    "shares": 16954.0,
-   "mv": 397397200.22,
-   "weight": 0.971767
+   "mv": 384321888.02,
+   "weight": 0.929227
   },
   {
    "symbol": "NDX_14",
@@ -342,53 +351,35 @@
    "type": "eln",
    "sector": "",
    "shares": 17101.0,
-   "mv": 384820549.88,
-   "weight": 0.941013
-  },
-  {
-   "symbol": "TXN",
-   "name": "TEXAS INSTRUMENTS INC",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 1263847.0,
-   "mv": 367627815.36,
-   "weight": 0.898971
-  },
-  {
-   "symbol": "MRVL",
-   "name": "MARVELL TECHNOLOGY INC",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 1989688.0,
-   "mv": 351548024.28,
-   "weight": 0.859651
+   "mv": 371255200.1,
+   "weight": 0.897634
   },
   {
    "symbol": "ASML",
    "name": "ASML HOLDING NV NY REG",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 250449.0,
-   "mv": 349676893.8,
-   "weight": 0.855075
+   "shares": 240704.0,
+   "mv": 345273038.72,
+   "weight": 0.834813
   },
   {
-   "symbol": "INTC",
-   "name": "INTEL CORP COMMON STOCK",
+   "symbol": "TXN",
+   "name": "TEXAS INSTRUMENTS INC",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 5332321.0,
-   "mv": 312420687.39,
-   "weight": 0.763971
+   "shares": 1144489.0,
+   "mv": 343232251.1,
+   "weight": 0.829879
   },
   {
-   "symbol": "LIN",
-   "name": "LINDE PLC COMMON STOCK",
+   "symbol": "MRVL",
+   "name": "MARVELL TECHNOLOGY INC",
    "type": "stock",
-   "sector": "Materials",
-   "shares": 624838.0,
-   "mv": 307570257.12,
-   "weight": 0.752111
+   "sector": "Information Technology",
+   "shares": 1929731.0,
+   "mv": 338088871.2,
+   "weight": 0.817443
   },
   {
    "symbol": "PEP",
@@ -396,116 +387,134 @@
    "type": "stock",
    "sector": "Consumer Staples",
    "shares": 2187726.0,
-   "mv": 298558967.22,
-   "weight": 0.730075
+   "mv": 304903372.62,
+   "weight": 0.737206
+  },
+  {
+   "symbol": "INTC",
+   "name": "INTEL CORP COMMON STOCK",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 5054743.0,
+   "mv": 297218888.4,
+   "weight": 0.718626
+  },
+  {
+   "symbol": "LIN",
+   "name": "LINDE PLC COMMON STOCK",
+   "type": "stock",
+   "sector": "Materials",
+   "shares": 589579.0,
+   "mv": 291340462.85,
+   "weight": 0.704413
   },
   {
    "symbol": "REGN",
    "name": "REGENERON PHARMACEUTICALS",
    "type": "stock",
    "sector": "Health Care",
-   "shares": 275804.0,
-   "mv": 282346070.88,
-   "weight": 0.690429
+   "shares": 269445.0,
+   "mv": 277501405.5,
+   "weight": 0.670953
   },
   {
    "symbol": "VRTX",
    "name": "VERTEX PHARMACEUTICALS",
    "type": "stock",
    "sector": "Health Care",
-   "shares": 529087.0,
-   "mv": 279543116.45,
-   "weight": 0.683575
+   "shares": 511396.0,
+   "mv": 268462444.16,
+   "weight": 0.649098
   },
   {
    "symbol": "ISRG",
    "name": "INTUITIVE SURGICAL INC",
    "type": "stock",
    "sector": "Health Care",
-   "shares": 672298.0,
-   "mv": 275790085.56,
-   "weight": 0.674398
-  },
-  {
-   "symbol": "AMAT",
-   "name": "APPLIED MATERIALS INC",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 824577.0,
-   "mv": 269282110.89,
-   "weight": 0.658483
-  },
-  {
-   "symbol": "SHOP",
-   "name": "SHOPIFY INC COMMON STOCK",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 1587524.0,
-   "mv": 264529124.12,
-   "weight": 0.646861
+   "shares": 637429.0,
+   "mv": 266120233.21,
+   "weight": 0.643435
   },
   {
    "symbol": "CSX",
    "name": "CSX CORP COMMON STOCK USD",
    "type": "stock",
    "sector": "Industrials",
-   "shares": 5579368.0,
-   "mv": 263346169.6,
-   "weight": 0.643968
+   "shares": 5435485.0,
+   "mv": 261609893.05,
+   "weight": 0.63253
+  },
+  {
+   "symbol": "AMAT",
+   "name": "APPLIED MATERIALS INC",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 768820.0,
+   "mv": 252372853.2,
+   "weight": 0.610196
+  },
+  {
+   "symbol": "SHOP",
+   "name": "SHOPIFY INC COMMON STOCK",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 1502441.0,
+   "mv": 248969498.11,
+   "weight": 0.601967
   },
   {
    "symbol": "BKNG",
    "name": "BOOKING HOLDINGS INC",
    "type": "stock",
    "sector": "Consumer Discretionary",
-   "shares": 1584842.0,
-   "mv": 234889432.82,
-   "weight": 0.574382
+   "shares": 1520422.0,
+   "mv": 232959058.84,
+   "weight": 0.563257
   },
   {
    "symbol": "NXPI",
    "name": "NXP SEMICONDUCTORS NV",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 860135.0,
-   "mv": 234610422.6,
-   "weight": 0.5737
+   "shares": 842253.0,
+   "mv": 230431998.27,
+   "weight": 0.557147
   },
   {
    "symbol": "SNPS",
    "name": "SYNOPSYS INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 491829.0,
-   "mv": 233284331.28,
-   "weight": 0.570457
+   "shares": 478366.0,
+   "mv": 230036642.08,
+   "weight": 0.556191
   },
   {
    "symbol": "QCOM",
    "name": "QUALCOMM INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 1378867.0,
-   "mv": 231663444.67,
-   "weight": 0.566493
+   "shares": 1335020.0,
+   "mv": 225418127.0,
+   "weight": 0.545024
   },
   {
    "symbol": "TMUS",
    "name": "T-MOBILE US INC COMMON",
    "type": "stock",
    "sector": "Communication Services",
-   "shares": 1407623.0,
-   "mv": 220264847.04,
-   "weight": 0.53862
+   "shares": 1311964.0,
+   "mv": 216421581.44,
+   "weight": 0.523272
   },
   {
-   "symbol": "MNST",
-   "name": "MONSTER BEVERAGE CORP",
+   "symbol": "APP",
+   "name": "APPLOVIN CORP COMMON",
    "type": "stock",
-   "sector": "Consumer Staples",
-   "shares": 4779159.0,
-   "mv": 209374955.79,
-   "weight": 0.511991
+   "sector": "Communication Services",
+   "shares": 421557.0,
+   "mv": 207283792.47,
+   "weight": 0.501178
   },
   {
    "symbol": "ABBV",
@@ -513,116 +522,107 @@
    "type": "stock",
    "sector": "Health Care",
    "shares": 722440.0,
-   "mv": 205808707.2,
-   "weight": 0.50327
+   "mv": 206018214.8,
+   "weight": 0.498118
+  },
+  {
+   "symbol": "HLT",
+   "name": "HILTON WORLDWIDE HOLDINGS",
+   "type": "stock",
+   "sector": "Consumer Discretionary",
+   "shares": 583816.0,
+   "mv": 204680051.44,
+   "weight": 0.494883
   },
   {
    "symbol": "MDLZ",
    "name": "MONDELEZ INTERNATIONAL",
    "type": "stock",
    "sector": "Consumer Staples",
-   "shares": 3272802.0,
-   "mv": 204942861.24,
-   "weight": 0.501153
+   "shares": 3167281.0,
+   "mv": 199887103.91,
+   "weight": 0.483294
+  },
+  {
+   "symbol": "MNST",
+   "name": "MONSTER BEVERAGE CORP",
+   "type": "stock",
+   "sector": "Consumer Staples",
+   "shares": 4482256.0,
+   "mv": 198563940.8,
+   "weight": 0.480095
   },
   {
    "symbol": "AMGN",
    "name": "AMGEN INC COMMON STOCK",
    "type": "stock",
    "sector": "Health Care",
-   "shares": 429217.0,
-   "mv": 202568963.15,
-   "weight": 0.495348
-  },
-  {
-   "symbol": "APP",
-   "name": "APPLOVIN CORP COMMON",
-   "type": "stock",
-   "sector": "Communication Services",
-   "shares": 447770.0,
-   "mv": 201532321.6,
-   "weight": 0.492813
-  },
-  {
-   "symbol": "ORLY",
-   "name": "O'REILLY AUTOMOTIVE INC",
-   "type": "stock",
-   "sector": "Consumer Discretionary",
-   "shares": 2189426.0,
-   "mv": 190699004.6,
-   "weight": 0.466322
+   "shares": 391655.0,
+   "mv": 186247618.7,
+   "weight": 0.450316
   },
   {
    "symbol": "CMCSA",
    "name": "COMCAST CORP COMMON STOCK",
    "type": "stock",
    "sector": "Communication Services",
-   "shares": 7130925.0,
-   "mv": 182123824.5,
-   "weight": 0.445353
+   "shares": 6885871.0,
+   "mv": 183301886.02,
+   "weight": 0.443194
+  },
+  {
+   "symbol": "ORLY",
+   "name": "O'REILLY AUTOMOTIVE INC",
+   "type": "stock",
+   "sector": "Consumer Discretionary",
+   "shares": 2122126.0,
+   "mv": 182990924.98,
+   "weight": 0.442442
   },
   {
    "symbol": "TER",
    "name": "TERADYNE INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 664929.0,
-   "mv": 169689880.8,
-   "weight": 0.414948
+   "shares": 653620.0,
+   "mv": 160450637.6,
+   "weight": 0.387943
   },
   {
    "symbol": "INTU",
    "name": "INTUIT INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 589432.0,
-   "mv": 161516156.64,
-   "weight": 0.39496
+   "shares": 554965.0,
+   "mv": 154147078.4,
+   "weight": 0.372702
   },
   {
    "symbol": "HON",
    "name": "HONEYWELL INTERNATIONAL",
    "type": "stock",
    "sector": "Industrials",
-   "shares": 618754.0,
-   "mv": 136812696.94,
-   "weight": 0.334552
-  },
-  {
-   "symbol": "WDC",
-   "name": "WESTERN DIGITAL CORP",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 355269.0,
-   "mv": 135012878.07,
-   "weight": 0.330151
+   "shares": 597121.0,
+   "mv": 135845027.5,
+   "weight": 0.328451
   },
   {
    "symbol": "MELI",
    "name": "MERCADOLIBRE INC COMMON",
    "type": "stock",
    "sector": "Consumer Discretionary",
-   "shares": 93068.0,
-   "mv": 134513041.76,
-   "weight": 0.328929
+   "shares": 89506.0,
+   "mv": 130378019.84,
+   "weight": 0.315233
   },
   {
-   "symbol": "SNDK",
-   "name": "SANDISK CORP COMMON STOCK",
+   "symbol": "WDC",
+   "name": "WESTERN DIGITAL CORP",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 1371192.0,
-   "mv": 132388587.6,
-   "weight": 0.323734
-  },
-  {
-   "symbol": "MAR",
-   "name": "MARRIOTT INTERNATIONAL",
-   "type": "stock",
-   "sector": "Consumer Discretionary",
-   "shares": 320846.0,
-   "mv": 127767294.12,
-   "weight": 0.312433
+   "shares": 350820.0,
+   "mv": 128084382.0,
+   "weight": 0.309687
   },
   {
    "symbol": "XEL",
@@ -630,26 +630,8 @@
    "type": "stock",
    "sector": "Utilities",
    "shares": 1585410.0,
-   "mv": 122964399.6,
-   "weight": 0.300688
-  },
-  {
-   "symbol": "SBUX",
-   "name": "STARBUCKS CORP COMMON",
-   "type": "stock",
-   "sector": "Consumer Discretionary",
-   "shares": 1169078.0,
-   "mv": 120157836.84,
-   "weight": 0.293825
-  },
-  {
-   "symbol": "ETN",
-   "name": "EATON CORP PLC COMMON",
-   "type": "stock",
-   "sector": "Industrials",
-   "shares": 361503.0,
-   "mv": 119903315.04,
-   "weight": 0.293203
+   "mv": 123598563.6,
+   "weight": 0.298841
   },
   {
    "symbol": "FANG",
@@ -657,8 +639,17 @@
    "type": "stock",
    "sector": "Energy",
    "shares": 714261.0,
-   "mv": 118917313.89,
-   "weight": 0.290792
+   "mv": 121317230.85,
+   "weight": 0.293325
+  },
+  {
+   "symbol": "ETN",
+   "name": "EATON CORP PLC COMMON",
+   "type": "stock",
+   "sector": "Industrials",
+   "shares": 361503.0,
+   "mv": 121226416.02,
+   "weight": 0.293106
   },
   {
    "symbol": "MA",
@@ -666,17 +657,35 @@
    "type": "stock",
    "sector": "Financials",
    "shares": 183869.0,
-   "mv": 118737084.13,
-   "weight": 0.290351
+   "mv": 120397421.2,
+   "weight": 0.291101
+  },
+  {
+   "symbol": "SNDK",
+   "name": "SANDISK CORP COMMON STOCK",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 1288896.0,
+   "mv": 118990878.72,
+   "weight": 0.2877
   },
   {
    "symbol": "DE",
    "name": "DEERE & CO COMMON STOCK",
    "type": "stock",
    "sector": "Industrials",
-   "shares": 193505.0,
-   "mv": 118719187.6,
-   "weight": 0.290308
+   "shares": 184855.0,
+   "mv": 115114754.15,
+   "weight": 0.278329
+  },
+  {
+   "symbol": "SBUX",
+   "name": "STARBUCKS CORP COMMON",
+   "type": "stock",
+   "sector": "Consumer Discretionary",
+   "shares": 1089135.0,
+   "mv": 114228478.8,
+   "weight": 0.276186
   },
   {
    "symbol": "SO",
@@ -684,8 +693,8 @@
    "type": "stock",
    "sector": "Utilities",
    "shares": 1226023.0,
-   "mv": 112426309.1,
-   "weight": 0.274919
+   "mv": 112524390.94,
+   "weight": 0.272065
   },
   {
    "symbol": "NEE",
@@ -693,17 +702,8 @@
    "type": "stock",
    "sector": "Utilities",
    "shares": 1331560.0,
-   "mv": 108295774.8,
-   "weight": 0.264819
-  },
-  {
-   "symbol": "TTWO",
-   "name": "TAKE-TWO INTERACTIVE",
-   "type": "stock",
-   "sector": "Communication Services",
-   "shares": 493530.0,
-   "mv": 101415479.7,
-   "weight": 0.247994
+   "mv": 109507494.4,
+   "weight": 0.264771
   },
   {
    "symbol": "LOW",
@@ -711,26 +711,26 @@
    "type": "stock",
    "sector": "Consumer Discretionary",
    "shares": 467042.0,
-   "mv": 100712936.88,
-   "weight": 0.246276
+   "mv": 101908564.4,
+   "weight": 0.246398
+  },
+  {
+   "symbol": "TTWO",
+   "name": "TAKE-TWO INTERACTIVE",
+   "type": "stock",
+   "sector": "Communication Services",
+   "shares": 480747.0,
+   "mv": 100961677.47,
+   "weight": 0.244109
   },
   {
    "symbol": "CPRT",
    "name": "COPART INC COMMON STOCK",
    "type": "stock",
    "sector": "Industrials",
-   "shares": 3052811.0,
-   "mv": 99430054.27,
-   "weight": 0.243139
-  },
-  {
-   "symbol": "ADBE",
-   "name": "ADOBE INC COMMON STOCK",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 486161.0,
-   "mv": 98423294.45,
-   "weight": 0.240677
+   "shares": 2988633.0,
+   "mv": 96562732.23,
+   "weight": 0.233473
   },
   {
    "symbol": "TMO",
@@ -738,8 +738,8 @@
    "type": "stock",
    "sector": "Health Care",
    "shares": 133359.0,
-   "mv": 94958275.95,
-   "weight": 0.232204
+   "mv": 95003618.01,
+   "weight": 0.229703
   },
   {
    "symbol": "CPAY",
@@ -747,8 +747,8 @@
    "type": "stock",
    "sector": "Financials",
    "shares": 199022.0,
-   "mv": 92049665.22,
-   "weight": 0.225092
+   "mv": 93836882.78,
+   "weight": 0.226882
   },
   {
    "symbol": "KO",
@@ -756,35 +756,26 @@
    "type": "stock",
    "sector": "Consumer Staples",
    "shares": 991441.0,
-   "mv": 91995810.39,
-   "weight": 0.22496
+   "mv": 92580760.58,
+   "weight": 0.223845
   },
   {
-   "symbol": "ARM",
-   "name": "ARM HOLDINGS PLC ADR USD",
+   "symbol": "ADBE",
+   "name": "ADOBE INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 459673.0,
-   "mv": 88533019.8,
-   "weight": 0.216492
+   "shares": 445662.0,
+   "mv": 91400819.58,
+   "weight": 0.220992
   },
   {
-   "symbol": "ROST",
-   "name": "ROSS STORES INC COMMON",
+   "symbol": "MAR",
+   "name": "MARRIOTT INTERNATIONAL",
    "type": "stock",
    "sector": "Consumer Discretionary",
-   "shares": 438852.0,
-   "mv": 86984854.92,
-   "weight": 0.212707
-  },
-  {
-   "symbol": "HLT",
-   "name": "HILTON WORLDWIDE HOLDINGS",
-   "type": "stock",
-   "sector": "Consumer Discretionary",
-   "shares": 246788.0,
-   "mv": 86501661.88,
-   "weight": 0.211525
+   "shares": 221949.0,
+   "mv": 89438788.53,
+   "weight": 0.216248
   },
   {
    "symbol": "CMG",
@@ -792,26 +783,26 @@
    "type": "stock",
    "sector": "Consumer Discretionary",
    "shares": 2442556.0,
-   "mv": 84488012.04,
-   "weight": 0.206601
+   "mv": 87272525.88,
+   "weight": 0.211011
   },
   {
-   "symbol": "DASH",
-   "name": "DOORDASH INC COMMON STOCK",
-   "type": "stock",
-   "sector": "Consumer Discretionary",
-   "shares": 495231.0,
-   "mv": 84159556.14,
-   "weight": 0.205798
-  },
-  {
-   "symbol": "ANT",
-   "name": "ANTHROPIC PBC COMMON",
+   "symbol": "ARM",
+   "name": "ARM HOLDINGS PLC ADR USD",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 592907.0,
-   "mv": 81524712.5,
-   "weight": 0.199355
+   "shares": 436686.0,
+   "mv": 85262941.5,
+   "weight": 0.206152
+  },
+  {
+   "symbol": "ROST",
+   "name": "ROSS STORES INC COMMON",
+   "type": "stock",
+   "sector": "Consumer Discretionary",
+   "shares": 416314.0,
+   "mv": 82967217.06,
+   "weight": 0.200601
   },
   {
    "symbol": "BMY",
@@ -819,17 +810,17 @@
    "type": "stock",
    "sector": "Health Care",
    "shares": 1504658.0,
-   "mv": 81146205.94,
-   "weight": 0.198429
+   "mv": 82726096.84,
+   "weight": 0.200018
   },
   {
-   "symbol": "DXCM",
-   "name": "DEXCOM INC COMMON STOCK",
+   "symbol": "DASH",
+   "name": "DOORDASH INC COMMON STOCK",
    "type": "stock",
-   "sector": "Health Care",
-   "shares": 983509.0,
-   "mv": 78188965.5,
-   "weight": 0.191198
+   "sector": "Consumer Discretionary",
+   "shares": 470906.0,
+   "mv": 80840433.02,
+   "weight": 0.195459
   },
   {
    "symbol": "MRNA",
@@ -837,17 +828,17 @@
    "type": "stock",
    "sector": "Health Care",
    "shares": 313836.0,
-   "mv": 75964003.8,
-   "weight": 0.185757
+   "mv": 75559155.36,
+   "weight": 0.18269
   },
   {
    "symbol": "HONA",
    "name": "HONEYWELL AEROSPACE INC",
    "type": "stock",
    "sector": "Industrials",
-   "shares": 433184.0,
-   "mv": 73203764.16,
-   "weight": 0.179007
+   "shares": 413594.0,
+   "mv": 70877603.78,
+   "weight": 0.17137
   },
   {
    "symbol": "PLD",
@@ -855,17 +846,8 @@
    "type": "stock",
    "sector": "Real Estate",
    "shares": 529653.0,
-   "mv": 68357016.18,
-   "weight": 0.167155
-  },
-  {
-   "symbol": "UNH",
-   "name": "UNITEDHEALTH GROUP INC",
-   "type": "stock",
-   "sector": "Health Care",
-   "shares": 166450.0,
-   "mv": 58117682.0,
-   "weight": 0.142117
+   "mv": 68251085.58,
+   "weight": 0.16502
   },
   {
    "symbol": "GILD",
@@ -873,17 +855,17 @@
    "type": "stock",
    "sector": "Health Care",
    "shares": 372273.0,
-   "mv": 57538514.88,
-   "weight": 0.140701
+   "mv": 58283060.88,
+   "weight": 0.140919
   },
   {
-   "symbol": "ALNY",
-   "name": "ALNYLAM PHARMACEUTICALS",
+   "symbol": "UNH",
+   "name": "UNITEDHEALTH GROUP INC",
    "type": "stock",
    "sector": "Health Care",
-   "shares": 310793.0,
-   "mv": 53213977.46,
-   "weight": 0.130126
+   "shares": 166450.0,
+   "mv": 57804756.0,
+   "weight": 0.139762
   },
   {
    "symbol": "NBIS",
@@ -891,26 +873,8 @@
    "type": "stock",
    "sector": "Information Technology",
    "shares": 500749.0,
-   "mv": 51246652.66,
-   "weight": 0.125315
-  },
-  {
-   "symbol": "KLAC",
-   "name": "KLA CORP COMMON STOCK USD",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 321979.0,
-   "mv": 48715422.7,
-   "weight": 0.119125
-  },
-  {
-   "symbol": "NOW",
-   "name": "SERVICENOW INC COMMON",
-   "type": "stock",
-   "sector": "Information Technology",
-   "shares": 606284.0,
-   "mv": 47981315.76,
-   "weight": 0.11733
+   "mv": 53164521.33,
+   "weight": 0.128543
   },
   {
    "symbol": "UBER",
@@ -918,53 +882,62 @@
    "type": "stock",
    "sector": "Industrials",
    "shares": 808142.0,
-   "mv": 47623808.06,
-   "weight": 0.116456
+   "mv": 48351135.86,
+   "weight": 0.116905
+  },
+  {
+   "symbol": "NOW",
+   "name": "SERVICENOW INC COMMON",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 606284.0,
+   "mv": 48193515.16,
+   "weight": 0.116524
   },
   {
    "symbol": "DDOG",
    "name": "DATADOG INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 232311.0,
-   "mv": 46747942.53,
-   "weight": 0.114314
+   "shares": 212420.0,
+   "mv": 43146750.4,
+   "weight": 0.104322
   },
   {
    "symbol": "ABNB",
    "name": "AIRBNB INC COMMON STOCK",
    "type": "stock",
    "sector": "Consumer Discretionary",
-   "shares": 250449.0,
-   "mv": 45694420.05,
-   "weight": 0.111738
+   "shares": 228622.0,
+   "mv": 42151038.14,
+   "weight": 0.101914
   },
   {
    "symbol": "PYPL",
    "name": "PAYPAL HOLDINGS INC",
    "type": "stock",
    "sector": "Financials",
-   "shares": 818907.0,
-   "mv": 44417515.68,
-   "weight": 0.108615
+   "shares": 721234.0,
+   "mv": 39934726.58,
+   "weight": 0.096556
+  },
+  {
+   "symbol": "KLAC",
+   "name": "KLA CORP COMMON STOCK USD",
+   "type": "stock",
+   "sector": "Information Technology",
+   "shares": 224748.0,
+   "mv": 34345989.36,
+   "weight": 0.083043
   },
   {
    "symbol": "WDAY",
    "name": "WORKDAY INC COMMON STOCK",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 191238.0,
-   "mv": 31074262.62,
-   "weight": 0.075987
-  },
-  {
-   "symbol": "PDD",
-   "name": "PDD HOLDINGS INC ADR USD",
-   "type": "stock",
-   "sector": "Consumer Discretionary",
-   "shares": 348050.0,
-   "mv": 30033234.5,
-   "weight": 0.073441
+   "shares": 174437.0,
+   "mv": 28609412.37,
+   "weight": 0.069173
   },
   {
    "symbol": "UPS",
@@ -972,17 +945,26 @@
    "type": "stock",
    "sector": "Industrials",
    "shares": 251582.0,
-   "mv": 27462691.12,
-   "weight": 0.067155
+   "mv": 27648861.8,
+   "weight": 0.06685
   },
   {
-   "symbol": "CEG",
-   "name": "CONSTELLATION ENERGY CORP",
+   "symbol": "PDD",
+   "name": "PDD HOLDINGS INC ADR USD",
    "type": "stock",
-   "sector": "Utilities",
-   "shares": 88810.0,
-   "mv": 23803744.3,
-   "weight": 0.058208
+   "sector": "Consumer Discretionary",
+   "shares": 301119.0,
+   "mv": 26350923.69,
+   "weight": 0.063712
+  },
+  {
+   "symbol": "CASH",
+   "name": "CASH",
+   "type": "cash",
+   "sector": "",
+   "shares": 24484896.0,
+   "mv": 24484896.9,
+   "weight": 0.0592
   },
   {
    "symbol": "HUBS",
@@ -990,17 +972,26 @@
    "type": "stock",
    "sector": "Information Technology",
    "shares": 146045.0,
-   "mv": 23741075.2,
-   "weight": 0.058055
+   "mv": 23448985.2,
+   "weight": 0.056696
   },
   {
    "symbol": "ALAB",
    "name": "ASTERA LABS INC COMMON",
    "type": "stock",
    "sector": "Information Technology",
-   "shares": 78898.0,
-   "mv": 18762733.38,
-   "weight": 0.045881
+   "shares": 68674.0,
+   "mv": 16524337.88,
+   "weight": 0.039953
+  },
+  {
+   "symbol": "CEG",
+   "name": "CONSTELLATION ENERGY CORP",
+   "type": "stock",
+   "sector": "Utilities",
+   "shares": 59826.0,
+   "mv": 16372581.42,
+   "weight": 0.039586
   },
   {
    "symbol": "MSTR",
@@ -1008,8 +999,8 @@
    "type": "stock",
    "sector": "Information Technology",
    "shares": 163974.0,
-   "mv": 9641671.2,
-   "weight": 0.023577
+   "mv": 9699062.1,
+   "weight": 0.023451
   }
  ]
 }
