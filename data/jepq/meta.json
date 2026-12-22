@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-22",
  "splits": [],
  "names_ko": {
   "AAPL": "애플",
@@ -70,27 +70,27 @@
  "official": {
   "sec_yield": {
    "value": 0.1568,
-   "asOf": "2026-12-17"
+   "asOf": "2026-12-18"
   },
   "rolling_12m": {
    "value": 0.1209,
-   "asOf": "2026-12-18"
+   "asOf": "2026-12-21"
   },
   "dist_yield": {
-   "value": 0.1368,
-   "asOf": "2026-12-18"
+   "value": 0.1363,
+   "asOf": "2026-12-21"
   },
   "nav": {
-   "value": 55.1062,
-   "asOf": "2026-12-18"
+   "value": 55.3122,
+   "asOf": "2026-12-21"
   },
   "aum": {
-   "value": 41916537797,
-   "asOf": "2026-12-18"
+   "value": 41762072686,
+   "asOf": "2026-12-21"
   },
   "source": "J.P. Morgan Asset Management JEPQ 상품 데이터",
   "url": "https://am.jpmorgan.com/us/en/asset-management/adv/products/jpmorgan-nasdaq-equity-premium-income-etf-etf-shares-46654q203",
-  "checked": "2026-12-21"
+  "checked": "2026-12-22"
  },
  "schedule": {
   "rows": [
