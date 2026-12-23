@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-22",
+ "checked": "2026-12-23",
  "parts": {
   "holdings": {
    "ok": true,
@@ -7,7 +7,7 @@
   },
   "official": {
    "ok": true,
-   "note": "SEC 수익률 기준일 2026-12-18, 발표 분배 2026-12-01 $0.64041"
+   "note": "SEC 수익률 기준일 2026-12-21, 발표 분배 2026-12-01 $0.64041"
   },
   "schedule": {
    "ok": true,
@@ -19,7 +19,7 @@
   },
   "kr_cost": {
    "ok": false,
-   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x7fdc56733020>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
+   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x7f4ab3b47200>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
   }
  }
 }
