@@ -59,6 +59,20 @@ def check_price_regression(old, new, completed):
     last_eligible = max((r[0] for r in old if r[0] in completed), default="")
     if new[-1][0] < last_eligible:
         raise RuntimeError("마지막 거래일이 기존보다 과거")
+    lost = sorted({r[0] for r in old if r[0] in completed} - {r[0] for r in new})
+    if lost:
+        raise RuntimeError(f"기존 마감 가격 누락({len(lost)}일, 마지막 {lost[-1]})")
+
+
+def price_freshness(prices, completed):
+    """Check all completed sessions from the first known price, not only the last date."""
+    expected = max(completed, default=None)
+    dates = {r[0] for r in prices if r[0] in completed}
+    actual = max(dates, default=None)
+    first = min(dates, default=None)
+    missing = sorted(d for d in completed if first is not None and d >= first and d not in dates)
+    return dict(fresh=bool(expected and actual == expected and not missing),
+                expectedAsOf=expected, asOf=actual, missingSessions=missing)
 
 
 def iso(d):
@@ -132,10 +146,17 @@ def attach_close_fx(divs, prices, fx, today):
 
 
 # ---------------------------------------------------------------- 수집
-def fetch_history(sym, since, completed=None):
+def fetch_history(sym, since, completed=None, *, diagnostics=None, end=None):
     if completed is None:
         completed = completed_us_equity_sessions(since, dt.datetime.now(dt.timezone.utc))
-    h = yf.Ticker(sym).history(start=since, auto_adjust=False, actions=True)
+    kwargs = dict(start=since, auto_adjust=False, actions=True)
+    if end is not None:
+        kwargs["end"] = end
+    h = yf.Ticker(sym).history(**kwargs)
+    if diagnostics is not None:
+        diagnostics["providerLastDate"] = max((session_date(ts) for ts in h.index), default=None)
+        diagnostics["invalidCloseDates"] = []
+        diagnostics["excludedUnclosedDates"] = []
     if "Close" not in h:
         raise RuntimeError("가격 자료에 Close 열이 없음")
     adj = h["Adj Close"] if "Adj Close" in h else h["Close"]
@@ -143,9 +164,13 @@ def fetch_history(sym, since, completed=None):
     for ts, raw_close, adjusted in zip(h.index, h["Close"], adj):
         day = session_date(ts)
         if not math.isfinite(raw_close) or raw_close <= 0:
+            if diagnostics is not None:
+                diagnostics["invalidCloseDates"].append(day)
             continue
         if day not in completed:
             skipped.add(day)
+            if diagnostics is not None:
+                diagnostics["excludedUnclosedDates"].append(day)
             continue
         if not math.isfinite(adjusted) or adjusted <= 0:
             raise RuntimeError(f"수정주가가 비정상임({day})")
@@ -264,9 +289,33 @@ def fetch_fund(sym):
     return dict(top=top, sectors=sectors, assets=assets)
 
 
-def collect(sym, since, fx, today, completed=None):
+def collect(sym, since, fx, today, completed=None, *, diagnostics=None):
+    if completed is None:
+        completed = completed_us_equity_sessions(since, dt.datetime.now(dt.timezone.utc))
     notes = []
-    prices, ydivs, splits, skipped = fetch_history(sym, since, completed)
+    initial = {}
+    attempts = [initial]
+    if diagnostics is not None:
+        diagnostics["priceAttempts"] = attempts
+    prices, ydivs, splits, skipped = fetch_history(sym, since, completed, diagnostics=initial)
+    initial.update(price_freshness(prices, completed))
+    if not initial["fresh"]:
+        # One retry with explicit exclusive end; never splice adjusted prices
+        # across provider snapshots or replace verified dates with fewer rows.
+        retry = {}
+        attempts.append(retry)
+        end = (dt.datetime.now(dt.timezone.utc).astimezone(NEW_YORK).date() + dt.timedelta(days=1)).isoformat()
+        retry["requestedEnd"] = end
+        try:
+            candidate = fetch_history(sym, since, completed, diagnostics=retry, end=end)
+            retry.update(price_freshness(candidate[0], completed))
+            retry["selected"] = {r[0] for r in prices} < {r[0] for r in candidate[0]}
+            if retry["selected"]:
+                prices, ydivs, splits, skipped = candidate
+        except Exception as e:
+            retry["error"] = f"{type(e).__name__}: {e}"
+            notes.append("종가 재조회 실패: " + retry["error"])
+    initial["selected"] = not any(a.get("selected") for a in attempts[1:])
     if skipped:
         notes.append(f"정규장 마감 미확인 가격 {len(skipped)}일 제외(마지막 {skipped[-1]})")
     try:
@@ -313,11 +362,13 @@ def main():
         print("환율 실패:", e)
 
     log, entries, changed = {}, [], []
+    expected = max(completed, default=None)
     for sym in every:
         dst = TDIR / f"{sym}.json"
         old = json.loads(dst.read_text(encoding="utf-8")) if dst.exists() else None
+        diagnostics = {}
         try:
-            new, notes = collect(sym, since, fx, today, completed)
+            new, notes = collect(sym, since, fx, today, completed, diagnostics=diagnostics)
             if old:
                 check_price_regression(old["prices"], new["prices"], completed)
                 if len(new["dividends"]) < len(old["dividends"]) - 1:
@@ -327,20 +378,26 @@ def main():
             if new != old:
                 dst.write_text(json.dumps(new, ensure_ascii=False, separators=(",", ":")) + "\n", encoding="utf-8")
                 changed.append(sym)
-            log[sym] = dict(ok=True, rows=len(new["prices"]), dividends=len(new["dividends"]), asOf=new["asOf"], notes=notes)
+            log[sym] = dict(ok=True, rows=len(new["prices"]), dividends=len(new["dividends"]), notes=notes)
             cur = new
         except Exception as e:  # noqa: BLE001
             traceback.print_exc()
             log[sym] = dict(ok=False, error=f"{type(e).__name__}: {e}")
             cur = old
+        freshness = price_freshness(cur["prices"] if cur else [], completed)
+        log[sym].update(freshness, **diagnostics)
+        log[sym]["priceStatus"] = ("error" if not log[sym]["ok"] else
+                                  "fresh" if freshness["fresh"] else "stale")
         if cur:
-            entries.append(dict(symbol=sym, name=cur["name"], type=cur["type"], asOf=cur["asOf"], listed=sym in tickers))
+            entries.append(dict(symbol=sym, name=cur["name"], type=cur["type"], asOf=cur["asOf"],
+                                priceStatus=log[sym]["priceStatus"], listed=sym in tickers))
         print(sym, json.dumps(log[sym], ensure_ascii=False))
         time.sleep(1.5)
 
     idx_path = DATA / "index.json"
     old_idx = json.loads(idx_path.read_text(encoding="utf-8")) if idx_path.exists() else {}
-    idx = dict(updated=old_idx.get("updated"), checked=today, since=since, fxSource="Yahoo Finance KRW=X 종가" if fx else None,
+    idx = dict(updated=old_idx.get("updated"), checked=today, checkedAt=observed_at.isoformat(), expectedAsOf=expected,
+               since=since, fxSource="Yahoo Finance KRW=X 종가" if fx else None,
                tickers=[e for e in entries if e["listed"]], extra=[e for e in entries if not e["listed"]],
                benchmarks=[b for b in bench if any(e["symbol"] == b for e in entries)], log=log)
     if changed or not idx["updated"]:
@@ -349,7 +406,11 @@ def main():
         e.pop("listed", None)
     idx_path.write_text(json.dumps(idx, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print("바뀐 종목:", ", ".join(changed) or "없음")
-    return 0 if any(v["ok"] for v in log.values()) else 1
+    incomplete = [sym for sym, v in log.items() if not (v["ok"] and v["fresh"])]
+    if incomplete:
+        print(f"::warning::가격 갱신 미완료({expected} 기준): {', '.join(incomplete)}")
+    # Workflow commits any usable data even if the collector exits nonzero.
+    return 0 if log and not incomplete else 1
 
 
 if __name__ == "__main__":

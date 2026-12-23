@@ -236,7 +236,22 @@ function render(T, BENCH, EXT) {
 
   /* ----- 머리글 · 최신 분배 ----- */
   $('rangeTxt').textContent = `${ym(R[0])} ~ ${ym(L)} 지급분`;
-  $('updTxt').textContent = IDX.updated || T.asOf;
+  $('updTxt').textContent = IDX.checked || IDX.updated || '-';
+  $('priceAsOf').textContent = pNow[0];
+  const priceLog = (IDX.log || {})[SYM] || {};
+  const freshnessEl = $('priceStatus');
+  const expectedPriceDate = IDX.expectedAsOf || priceLog.expectedAsOf;
+  const missingPriceDates = priceLog.missingSessions || [];
+  const priceStatus = priceLog.priceStatus;
+  const dateMismatch = expectedPriceDate && pNow[0] !== expectedPriceDate;
+  const stalePrice = priceStatus === 'stale' || priceStatus === 'error' || dateMismatch || missingPriceDates.length;
+  freshnessEl.textContent = stalePrice
+    ? (priceStatus === 'error' ? '수집 오류' : '종가 누락') + (expectedPriceDate ? ` · 목표 ${expectedPriceDate}` : '')
+    : priceStatus === 'fresh' ? '최신 확인' : '최신 여부 미확인';
+  freshnessEl.style.color = stalePrice ? 'var(--up-ink)' : 'var(--muted)';
+  freshnessEl.title = missingPriceDates.length
+    ? `누락 거래일 ${missingPriceDates.length}일: ${missingPriceDates.slice(-10).join(', ')}`
+    : '마지막 수집 시 확인된 완료 거래일 기준';
   $('latestLbl').textContent = `최신 ${DV} · ${perLabel(L)} 지급분`;
   $('latestAmt').innerHTML = `${usd(L.amt, 5)}<span>1주당</span>`;
   $('latestChips').innerHTML =
