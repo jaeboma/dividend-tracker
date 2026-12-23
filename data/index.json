@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-23",
- "checked": "2026-12-23",
+ "updated": "2026-12-24",
+ "checked": "2026-12-24",
+ "checkedAt": "2026-12-23T23:31:27.078570+00:00",
+ "expectedAsOf": "2026-12-23",
  "since": "2006-01-01",
  "fxSource": "Yahoo Finance KRW=X 종가",
  "tickers": [
@@ -8,49 +10,57 @@
    "symbol": "JEPQ",
    "name": "JPMorgan Nasdaq Equity Premium Income ETF",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "JEPI",
    "name": "JPMorgan Equity Premium Income ETF",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "SCHD",
    "name": "Schwab U.S. Dividend Equity ETF",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "QQQ",
    "name": "Invesco QQQ Trust",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "SPY",
    "name": "State Street SPDR S&P 500 ETF Trust",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "O",
    "name": "Realty Income Corporation",
    "type": "EQUITY",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "QQQI",
    "name": "NEOS NASDAQ-100(R) High Income ETF",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   },
   {
    "symbol": "GPIQ",
    "name": "Goldman Sachs Nasdaq-100 Premiu",
    "type": "ETF",
-   "asOf": "2026-12-21"
+   "asOf": "2026-12-23",
+   "priceStatus": "stale"
   }
  ],
  "extra": [],
@@ -62,75 +72,339 @@
  "log": {
   "JEPQ": {
    "ok": true,
-   "rows": 1163,
+   "rows": 1164,
    "dividends": 55,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "JEPI": {
    "ok": true,
-   "rows": 1655,
+   "rows": 1656,
    "dividends": 78,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "SCHD": {
    "ok": true,
-   "rows": 3814,
+   "rows": 3815,
    "dividends": 61,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "QQQ": {
    "ok": true,
-   "rows": 5275,
+   "rows": 5276,
    "dividends": 87,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "SPY": {
    "ok": true,
-   "rows": 5275,
+   "rows": 5276,
    "dividends": 84,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "O": {
    "ok": true,
-   "rows": 5275,
+   "rows": 5276,
    "dividends": 251,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "QQQI": {
    "ok": true,
-   "rows": 727,
+   "rows": 728,
    "dividends": 34,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   },
   "GPIQ": {
    "ok": true,
-   "rows": 790,
+   "rows": 791,
    "dividends": 37,
-   "asOf": "2026-12-21",
    "notes": [
     "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
-   ]
+   ],
+   "fresh": false,
+   "expectedAsOf": "2026-12-23",
+   "asOf": "2026-12-23",
+   "missingSessions": [
+    "2026-12-22"
+   ],
+   "priceAttempts": [
+    {
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": true
+    },
+    {
+     "requestedEnd": "2026-12-24",
+     "providerLastDate": "2026-12-23",
+     "invalidCloseDates": [],
+     "excludedUnclosedDates": [],
+     "fresh": false,
+     "expectedAsOf": "2026-12-23",
+     "asOf": "2026-12-23",
+     "missingSessions": [
+      "2026-12-22"
+     ],
+     "selected": false
+    }
+   ],
+   "priceStatus": "stale"
   }
  }
 }
