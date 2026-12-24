@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-24",
  "checked": "2026-12-24",
- "checkedAt": "2026-12-24T02:54:48.651743+00:00",
+ "checkedAt": "2026-12-24T06:43:19.237828+00:00",
  "expectedAsOf": "2026-12-23",
  "since": "2006-01-01",
  "fxSource": "Yahoo Finance KRW=X 종가",
@@ -11,14 +11,14 @@
    "name": "JPMorgan Nasdaq Equity Premium Income ETF",
    "type": "ETF",
    "asOf": "2026-12-23",
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   },
   {
    "symbol": "JEPI",
    "name": "JPMorgan Equity Premium Income ETF",
    "type": "ETF",
    "asOf": "2026-12-23",
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   },
   {
    "symbol": "SCHD",
@@ -53,14 +53,14 @@
    "name": "NEOS NASDAQ-100(R) High Income ETF",
    "type": "ETF",
    "asOf": "2026-12-23",
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   },
   {
    "symbol": "GPIQ",
    "name": "Goldman Sachs Nasdaq-100 Premiu",
    "type": "ETF",
    "asOf": "2026-12-23",
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   }
  ],
  "extra": [],
@@ -71,88 +71,54 @@
  ],
  "log": {
   "JEPQ": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거",
-   "fresh": false,
+   "ok": true,
+   "rows": 1165,
+   "dividends": 55,
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ],
+   "fresh": true,
    "expectedAsOf": "2026-12-23",
    "asOf": "2026-12-23",
-   "missingSessions": [
-    "2026-12-22"
-   ],
+   "missingSessions": [],
    "priceAttempts": [
     {
      "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
+     "invalidCloseDates": [],
      "excludedUnclosedDates": [],
-     "fresh": false,
+     "fresh": true,
      "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
+     "asOf": "2026-12-23",
+     "missingSessions": [],
      "selected": true
-    },
-    {
-     "requestedEnd": "2026-12-24",
-     "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
-     "excludedUnclosedDates": [],
-     "fresh": false,
-     "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
-     "selected": false
     }
    ],
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   },
   "JEPI": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거",
-   "fresh": false,
+   "ok": true,
+   "rows": 1657,
+   "dividends": 78,
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ],
+   "fresh": true,
    "expectedAsOf": "2026-12-23",
    "asOf": "2026-12-23",
-   "missingSessions": [
-    "2026-12-22"
-   ],
+   "missingSessions": [],
    "priceAttempts": [
     {
      "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
+     "invalidCloseDates": [],
      "excludedUnclosedDates": [],
-     "fresh": false,
+     "fresh": true,
      "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
+     "asOf": "2026-12-23",
+     "missingSessions": [],
      "selected": true
-    },
-    {
-     "requestedEnd": "2026-12-24",
-     "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
-     "excludedUnclosedDates": [],
-     "fresh": false,
-     "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
-     "selected": false
     }
    ],
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   },
   "SCHD": {
    "ok": true,
@@ -255,88 +221,54 @@
    "priceStatus": "fresh"
   },
   "QQQI": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거",
-   "fresh": false,
+   "ok": true,
+   "rows": 729,
+   "dividends": 34,
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ],
+   "fresh": true,
    "expectedAsOf": "2026-12-23",
    "asOf": "2026-12-23",
-   "missingSessions": [
-    "2026-12-22"
-   ],
+   "missingSessions": [],
    "priceAttempts": [
     {
      "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
+     "invalidCloseDates": [],
      "excludedUnclosedDates": [],
-     "fresh": false,
+     "fresh": true,
      "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
+     "asOf": "2026-12-23",
+     "missingSessions": [],
      "selected": true
-    },
-    {
-     "requestedEnd": "2026-12-24",
-     "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
-     "excludedUnclosedDates": [],
-     "fresh": false,
-     "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
-     "selected": false
     }
    ],
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   },
   "GPIQ": {
-   "ok": false,
-   "error": "RuntimeError: 마지막 거래일이 기존보다 과거",
-   "fresh": false,
+   "ok": true,
+   "rows": 792,
+   "dividends": 37,
+   "notes": [
+    "Nasdaq.com에 지급일 이력이 없어(나스닥 상장 종목만 제공) 최근 배당락일→지급일 간격으로 지급일을 추정"
+   ],
+   "fresh": true,
    "expectedAsOf": "2026-12-23",
    "asOf": "2026-12-23",
-   "missingSessions": [
-    "2026-12-22"
-   ],
+   "missingSessions": [],
    "priceAttempts": [
     {
      "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
+     "invalidCloseDates": [],
      "excludedUnclosedDates": [],
-     "fresh": false,
+     "fresh": true,
      "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
+     "asOf": "2026-12-23",
+     "missingSessions": [],
      "selected": true
-    },
-    {
-     "requestedEnd": "2026-12-24",
-     "providerLastDate": "2026-12-23",
-     "invalidCloseDates": [
-      "2026-12-23"
-     ],
-     "excludedUnclosedDates": [],
-     "fresh": false,
-     "expectedAsOf": "2026-12-23",
-     "asOf": "2026-12-22",
-     "missingSessions": [
-      "2026-12-23"
-     ],
-     "selected": false
     }
    ],
-   "priceStatus": "error"
+   "priceStatus": "fresh"
   }
  }
 }
