@@ -1,13 +1,13 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "parts": {
   "holdings": {
    "ok": true,
-   "note": "기준일 2026-12-30 (갱신)"
+   "note": "기준일 2026-12-30"
   },
   "official": {
    "ok": true,
-   "note": "SEC 수익률 기준일 2026-12-29, 발표 분배 2026-12-31 $0.7266"
+   "note": "SEC 수익률 기준일 2026-12-30, 발표 분배 2026-12-31 $0.7266"
   },
   "schedule": {
    "ok": true,
@@ -18,8 +18,8 @@
    "error": "RuntimeError: 요청 실패(HTTP 403)"
   },
   "kr_cost": {
-   "ok": true,
-   "note": "최신(2026-11-30)"
+   "ok": false,
+   "error": "RuntimeError: KOFIA 조회 실패: HTTPSConnectionPool(host='dis.kofia.or.kr', port=443): Max retries exceeded with url: /proframeWeb/XMLSERVICES/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='dis.kofia.or.kr', port=443) at 0x7fc670d5a900>, 'Connection to dis.kofia.or.kr timed out. (connect timeout="
   }
  }
 }
