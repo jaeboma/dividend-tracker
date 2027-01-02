@@ -1,9 +1,9 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "parts": {
   "holdings": {
    "ok": true,
-   "note": "기준일 2026-12-31 (갱신)"
+   "note": "기준일 2026-12-31"
   },
   "official": {
    "ok": true,
